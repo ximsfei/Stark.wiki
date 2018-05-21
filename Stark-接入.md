@@ -8,7 +8,7 @@ buildscript {
         jcenter()
     }
     dependencies {
-        classpath 'com.ximsfei:stark-gradle:0.0.1'
+        classpath 'com.ximsfei:stark-gradle:0.0.2'
     }
 }
 ```
@@ -20,9 +20,12 @@ apply plugin: 'com.android.application'
 apply plugin: 'com.ximsfei.stark'
 
 dependencies {
-    implementation 'com.ximsfei:stark-core:0.0.1'
+    implementation 'com.ximsfei:stark-core:0.0.2'
+    implementation 'io.sigpipe:jbsdiff:1.0'
 }
 ```
+
+*注：stark-core 依赖 jbsdiff 进行资源文件的合并操作，所以项目中需要添加对 jbsdiff 的依赖*
 
 3. 在`Application`的`attachBaseContext`中初始化:
 
