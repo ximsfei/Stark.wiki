@@ -372,7 +372,7 @@ public class Stark {
 | 修复so | no | yes | no | no | no |
 | 全平台支持 | yes | yes | yes | yes | yes |
 | 即时生效 | yes | no | no | yes | yes |
-| 新能损耗 | 较小 | 较小 | 较大 | 较小 | 较小 |
+| 性能损耗 | 较小 | 较小 | 较大 | 较小 | 较小 |
 | 补丁包大小 | 较小 | 较小 | 较大 | 一般 | 一般 |
 | 开发透明 | yes | yes | yes | no | no |
 | 复杂度 | 较低 | 较低 | 较低 | 复杂 | 复杂 |
