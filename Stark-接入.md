@@ -60,6 +60,12 @@ public class AnyClass {
 
 3. 修复代码或资源，执行Stark Gradle Task `starkGeneratePatch+BuildType`，重打包apk，根据备份的文件生成补丁包。
 
+## Stark ProGuard
+
+```pro
+-keep class com.ximsfei.stark.core.runtime.** {public *;}
+```
+
 ## Stark 配置文件
 
 > stark.properties
