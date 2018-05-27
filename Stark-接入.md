@@ -8,7 +8,7 @@ buildscript {
         jcenter()
     }
     dependencies {
-        classpath 'com.ximsfei:stark-gradle:0.0.2'
+        classpath 'com.ximsfei:stark-gradle:0.0.3'
     }
 }
 ```
@@ -20,7 +20,7 @@ apply plugin: 'com.android.application'
 apply plugin: 'com.ximsfei.stark'
 
 dependencies {
-    implementation 'com.ximsfei:stark-core:0.0.2'
+    implementation 'com.ximsfei:stark-core:0.0.3'
     implementation 'io.sigpipe:jbsdiff:1.0'
 }
 ```
