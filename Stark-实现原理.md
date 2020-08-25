@@ -34,7 +34,7 @@ Stark 在 APK 打包时，参考 InstantRun 在每个方法前注入了一段类
 
 ```java
 public class AnyClass {
-    public StarkChange $starkChange;
+    public static volatile StarkChange $starkChange;
     public void init() {
         if ($starkChange != null) {
             $starkChange.access$dispatch("init.()V", new Object[]{this});
